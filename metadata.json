@@ -1,0 +1,6 @@
+{
+  "name": "NDAO'AUTO",
+  "description": "Plateforme automobile haut de gamme NDAO'AUTO : catalogue, annonces vidéo, commandes, négociations, messagerie et espace propriétaire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
